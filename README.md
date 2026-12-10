@@ -1,53 +1,38 @@
 # Sai Kumar — Talent Exchange
 
-A responsive personal brand and US IT staffing professional website.
+A responsive personal brand and professional networking website for Sai Kumar, focused on US IT staffing and bench sales recruitment.
 
-## Personal details configured
-- Name: Sai Kumar
-- Focus: US IT staffing / end-to-end bench sales recruitment
-- Email: Saikumaryadav124@gmail.com
-- LinkedIn: https://www.linkedin.com/in/sai-kumar-90232b203/
+## Files
+- `index.html` — page structure and content
+- `styles.css` — bold graphic visual system and responsive layouts
+- `script.js` — mobile navigation, year and email-draft enquiry form
+- `assets/sai-profile.webp` — original profile photo asset, copied without editing
 
 ## Preview locally
-This is a static website; no build step or framework installation is required.
-
-1. Extract the ZIP.
-2. Open `index.html` in a browser, or run a local server from this folder:
+Open `index.html` in a browser, or run a local static server from this directory:
 
 ```bash
 python -m http.server 8000
 ```
 
-3. Visit `http://localhost:8000`.
+Then visit `http://localhost:8000`.
 
-## Deploy with GitHub Pages
-1. Create a GitHub repository, for example `sai-talent-exchange`.
-2. Upload `index.html`, `styles.css`, `script.js`, and this README to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. GitHub will provide the public website URL after deployment.
+## Publish on GitHub Pages
+1. Upload/replace `index.html`, `styles.css`, `script.js`, and the `assets` folder in the repository root.
+2. Keep GitHub Pages enabled for the `main` branch and `/ (root)`.
+3. Wait for the Pages deployment to complete.
 
-## Alternative: deploy with Netlify
-1. Extract the ZIP on your computer.
-2. Open Netlify and sign in.
-3. Use **Add new site → Deploy manually** and drag the extracted project folder into the deploy area.
-4. Netlify will provide a temporary public URL. You can connect a custom domain later.
+## Connect a custom domain
+A domain name has not yet been selected. Once you register one, add the exact domain in **Repository → Settings → Pages → Custom domain**. GitHub will provide the DNS instructions for your domain type. At your domain registrar, add the required DNS records exactly as GitHub displays them, then enable **Enforce HTTPS** when it becomes available.
+
+If using a subdomain such as `www.example.com`, configure the CNAME record to `Saikumar1945.github.io`. If using an apex/root domain such as `example.com`, use the A/AAAA records currently listed in GitHub's Pages documentation/settings. Do not guess DNS values; use GitHub's current instructions.
+
+After the actual domain is known, create a `CNAME` file in the repository root containing only that domain. Do not add a placeholder CNAME file.
+
+## Enquiry form and privacy
+The candidate enquiry form opens a pre-addressed email draft to `Saikumaryadav124@gmail.com`. It does not send data to a server or store submissions. Visitors are advised not to submit identity, passport, visa or other sensitive documents.
 
 ## Before launch
-- Review all professional claims and make sure they accurately describe your experience.
-- Add real, verified achievements only; do not invent placement counts, client relationships, or performance metrics.
-- Check the site on a phone and desktop.
-- Consider adding a professional headshot if you want one.
-- A custom domain is optional. You can launch on the free GitHub Pages or Netlify URL first.
-
-## Candidate enquiry form: current behavior
-The candidate form opens a pre-addressed email draft in the visitor's email application. It does not send data automatically or store candidate information on this website. Visitors must review and send the email themselves.
-
-Do not ask candidates to send passports, visa documents, Social Security numbers, dates of birth, or other sensitive identity documents through this website. If you later introduce online candidate registration or file uploads, use a secure, access-controlled backend, a clear privacy notice, an appropriate retention policy, and suitable consent and compliance review.
-
-## Files
-- `index.html` — website content and structure
-- `styles.css` — responsive visual design
-- `script.js` — mobile navigation and email-draft interaction
-- `README.md` — setup and deployment guide
+- Confirm that the contact email and LinkedIn URL are current.
+- Register and provide the chosen custom domain before adding a `CNAME` file.
+- Test the website on mobile and desktop after publishing.
